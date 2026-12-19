@@ -1,0 +1,17 @@
+.mcp.json
+**/obj/
+**/bin/
+*.rvt
+*.rfa
+*.user
+!/bin/
+/bin/*
+!/bin/SketchBridge2027.dll
+!/bin/SketchMcp.dll
+!/bin/SketchMcp.deps.json
+!/bin/SketchMcp.runtimeconfig.json
+.vs/
+.vscode/
+*.pdb
+.env
+*.log
